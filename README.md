@@ -1,4 +1,4 @@
-# Hawley.Hub
+# DevcodeX.Hub
 
 A premium 3D developer hub built with **Next.js 14 (App Router)**, **TypeScript**,
 **Tailwind CSS**, **Three.js**, **Framer Motion**, and **Resend** for the
