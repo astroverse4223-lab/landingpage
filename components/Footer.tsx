@@ -13,10 +13,10 @@ export default function Footer() {
           </span>
           <div>
             <div className="font-display font-semibold tracking-tight">
-              Hawley<span className="text-electric">.</span>Hub
+              DevCodeX<span className="text-electric">.</span>Hub
             </div>
             <div className="text-xs text-white/45">
-              © {new Date().getFullYear()} David Hawley. Designed & built with care.
+              © {new Date().getFullYear()} DevcodeX. Designed & built with care.
             </div>
           </div>
         </div>

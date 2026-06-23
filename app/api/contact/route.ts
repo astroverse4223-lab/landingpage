@@ -42,7 +42,7 @@ export async function POST(req: Request) {
     const apiKey = process.env.RESEND_API_KEY;
     const to = process.env.CONTACT_TO_EMAIL || "devxodex01@gmail.com";
     const from =
-      process.env.CONTACT_FROM_EMAIL || "Hawley.Hub <onboarding@resend.dev>";
+      process.env.CONTACT_FROM_EMAIL || "DevCodeX.Hub <onboarding@resend.dev>";
 
     if (!apiKey) {
       console.error("[contact] RESEND_API_KEY is missing");
@@ -90,14 +90,14 @@ export async function POST(req: Request) {
 
     const resend = new Resend(apiKey);
 
-    const subject = `New message from ${name} — Hawley.Hub`;
+    const subject = `New message from ${name} — DevCodeX.Hub`;
 
     const html = `
       <div style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; max-width: 560px; margin: 0 auto; padding: 24px;">
         <div style="border-radius: 16px; overflow: hidden; background: #0a0a0f; border: 1px solid rgba(0,212,255,0.3);">
           <div style="padding: 24px; background: linear-gradient(135deg, rgba(0,212,255,0.12), rgba(138,43,226,0.12)); border-bottom: 1px solid rgba(255,255,255,0.06);">
             <div style="font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: rgba(255,255,255,0.55);">
-              Hawley.Hub — Contact Form
+              DevCodeX.Hub — Contact Form
             </div>
             <div style="margin-top: 8px; font-size: 22px; font-weight: 600; color: #fff;">
               ${escapeHtml(name)} reached out
@@ -127,13 +127,13 @@ export async function POST(req: Request) {
           </div>
         </div>
         <p style="margin-top: 16px; font-size: 11px; color: rgba(255,255,255,0.35); text-align: center;">
-          Sent from the Hawley.Hub landing page · hawley.hub
+          Sent from the DevCodeX.Hub landing page · devcodex.hub
         </p>
       </div>
     `;
 
     const text = [
-      `New message from ${name} via Hawley.Hub`,
+      `New message from ${name} via DevCodeX.Hub`,
       ``,
       `From:  ${name} <${email}>`,
       `Sent:  ${new Date().toISOString()}`,

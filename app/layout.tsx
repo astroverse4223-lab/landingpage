@@ -21,11 +21,11 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "David Hawley — Building AI, Software, Communities & Digital Experiences",
+  title: "DevcodeX — Building AI, Software, Communities & Digital Experiences",
   description:
     "Premium 3D developer hub. Full Stack Developer • AI Builder • Entrepreneur • Creator.",
   keywords: [
-    "David Hawley",
+    "DevcodeX",
     "AI Developer",
     "Full Stack",
     "Jarvis Omega",
@@ -33,9 +33,9 @@ export const metadata: Metadata = {
     "Next.js",
     "Three.js",
   ],
-  authors: [{ name: "David Hawley" }],
+  authors: [{ name: "DevcodeX" }],
   openGraph: {
-    title: "David Hawley — Developer Project Hub",
+    title: "DevcodeX — Developer Project Hub",
     description: "Building AI, Software, Communities & Digital Experiences.",
     type: "website",
   },

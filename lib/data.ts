@@ -237,7 +237,7 @@ export const timeline: TimelineEntry[] = [
   {
     year: "2024 — Now",
     title: "Entrepreneur & Builder",
-    org: "Hawley Digital",
+    org: "DevCodeX",
     description:
       "Building an ecosystem of products — platforms, communities, AI tools, and real-world businesses. Long-term, compounding, technical.",
     highlight: "6 Active Ventures",
@@ -268,7 +268,7 @@ export type Testimonial = {
 export const testimonials: Testimonial[] = [
   {
     quote:
-      "David builds like an architect with a creator's soul. His AI tools are the real deal — production-grade, opinionated, and beautiful.",
+      "DevCodeX builds like an architect with a creator's soul. The AI tools are the real deal — production-grade, opinionated, and beautiful.",
     name: "A. Mercer",
     role: "CTO, Neural Forge",
     initials: "AM",
@@ -282,14 +282,14 @@ export const testimonials: Testimonial[] = [
   },
   {
     quote:
-      "Working with David felt like hiring a small studio that thinks like a founder. We shipped a community platform in eight weeks.",
+      "Working with DevCodeX felt like hiring a small studio that thinks like a founder. We shipped a community platform in eight weeks.",
     name: "S. Okafor",
     role: "Head of Product, Realm Collective",
     initials: "SO",
   },
   {
     quote:
-      "Polished, futuristic, and actually works at 60fps on mobile. David's the rare designer-engineer who can do both at world-class level.",
+      "Polished, futuristic, and actually works at 60fps on mobile. The rare designer-engineer who can do both at world-class level.",
     name: "L. Vance",
     role: "Design Lead, Atlas Studio",
     initials: "LV",

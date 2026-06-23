@@ -7,7 +7,7 @@ import GlowButton from "./ui/GlowButton";
 
 const Scene3D = dynamic(() => import("./Scene3D"), { ssr: false });
 
-const titleLetters = "DAVID HAWLEY".split("");
+const titleLetters = "DEVCODEX".split("");
 
 export default function Hero() {
   const scrollTo = (id: string) =>
@@ -47,7 +47,7 @@ export default function Hero() {
 
         {/* Title */}
         <h1 className="mt-6 font-display font-bold leading-[0.95] tracking-tight text-[clamp(2.5rem,9vw,7.5rem)]">
-          <span className="sr-only">David Hawley</span>
+          <span className="sr-only">DevCodeX</span>
           <span aria-hidden className="flex justify-center flex-wrap">
             {titleLetters.map((c, i) => (
               <motion.span

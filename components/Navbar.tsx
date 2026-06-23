@@ -48,7 +48,7 @@ export default function Navbar() {
           <button
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
             className="flex items-center gap-2 group"
-            aria-label="Hawley Hub home"
+            aria-label="DevCodeX Hub home"
           >
             <span className="relative flex h-9 w-9 items-center justify-center rounded-xl bg-gradient-to-br from-electric via-cyan-glow to-neon shadow-glow-blue">
               <Sparkles className="h-4 w-4 text-space-950" strokeWidth={2.5} />
@@ -56,7 +56,7 @@ export default function Navbar() {
             </span>
             <div className="flex flex-col leading-tight">
               <span className="text-[15px] font-semibold tracking-tight">
-                Hawley<span className="text-electric">.</span>Hub
+                DevCodeX<span className="text-electric">.</span>Hub
               </span>
               <span className="text-[10px] uppercase tracking-[0.18em] text-white/40">
                 Developer Ecosystem

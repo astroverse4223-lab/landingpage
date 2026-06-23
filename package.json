@@ -1,8 +1,8 @@
 {
-  "name": "hawley-hub",
+  "name": "devcodex-hub",
   "version": "1.0.0",
   "private": true,
-  "description": "Premium 3D Developer Project Hub for David Hawley",
+  "description": "Premium 3D Developer Project Hub for DevCodeX",
   "scripts": {
     "dev": "next dev -p 3000",
     "build": "next build",

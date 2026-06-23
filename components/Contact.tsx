@@ -22,14 +22,14 @@ const socials = [
   },
   {
     label: "LinkedIn",
-    handle: "in/david-hawley-5936a817a",
+    handle: "LinkedIn",
     href: "https://www.linkedin.com/in/david-hawley-5936a817a/",
     icon: Linkedin,
     tone: "from-cyan-glow/40 to-cyan-glow/0",
   },
   {
     label: "Portfolio",
-    handle: "Hawley.Hub",
+    handle: "DevCodeX.Hub",
     href: "#hero",
     icon: Globe,
     tone: "from-neon/40 to-neon/0",

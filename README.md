@@ -1,4 +1,4 @@
-# Hawley.Hub
+# DevCodeX.Hub
 
 A premium 3D developer hub built with **Next.js 14 (App Router)**, **TypeScript**,
 **Tailwind CSS**, **Three.js**, **Framer Motion**, and **Resend** for the
@@ -30,7 +30,7 @@ The contact form on `/api/contact` is wired to **Resend's HTTP API**
    ```
    RESEND_API_KEY=re_xxxxxxxxxxxxxxxxxxxxxxxxxx
    CONTACT_TO_EMAIL=devxodex01@gmail.com
-   CONTACT_FROM_EMAIL=Hawley.Hub <onboarding@resend.dev>
+   CONTACT_FROM_EMAIL=DevCodeX.Hub <onboarding@resend.dev>
    ```
 4. Restart `npm run dev`.
 
@@ -42,11 +42,11 @@ That's it — submissions from the form will now land in your inbox.
 fine for testing, but real visitors can't receive from it. Before going live:
 
 1. In Resend → **Domains → Add Domain**, add a domain you control
-   (e.g. `davidhawley.dev`).
+   (e.g. `devcodex.dev` or whatever you own).
 2. Add the DNS records Resend gives you (SPF + DKIM).
 3. Once verified, update `.env.local`:
    ```
-   CONTACT_FROM_EMAIL=Hawley.Hub <hello@davidhawley.dev>
+   CONTACT_FROM_EMAIL=DevCodeX.Hub <hello@yourdomain.com>
    ```
 4. Redeploy. Now the form works for everyone.
 
@@ -105,6 +105,6 @@ lib/
 | --- | --- |
 | Email | devxodex01@gmail.com |
 | GitHub | [@astroverse4223-lab](https://github.com/astroverse4223-lab) |
-| LinkedIn | [in/david-hawley-5936a817a](https://www.linkedin.com/in/david-hawley-5936a817a/) |
+| LinkedIn | [LinkedIn](https://www.linkedin.com/in/david-hawley-5936a817a/) |
 
 Update `components/Contact.tsx` and `components/Footer.tsx` to change them.
